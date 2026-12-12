@@ -16,6 +16,39 @@
 - Данные сохраняются в _volumes_.
 - Код соответствует PEP 8.
 
+## Как запустить проект
+  
+Cоздать и активировать виртуальное окружение:
+
+* Если у вас Linux/macOS
+  
+```bash
+python3 -m venv venv
+```
+```bash
+source venv/bin/activate
+```
+
+* Если у вас windows
+
+```bash
+python -m venv venv
+```
+```bash
+source venv/scripts/activate
+```
+
+Обновите менеджер пакетов pip:
+
+```bash
+python -m pip install --upgrade pip
+```
+
+Установить зависимости из файла requirements.txt:
+
+```bash
+pip install -r backend/requirements.txt
+```
 
 ### Автор проекта
 
