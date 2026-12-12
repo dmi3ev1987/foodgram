@@ -17,13 +17,38 @@
 - Код соответствует PEP 8.
 
 ## Как запустить проект
+
+### Для проекта требуется версия python3.9 (установка для Linux ниже)
+
+Список всех версий в Ubuntu:
+
+```
+ls /usr/bin/python*
+```
+Установка python 3.9 и venv-3.9
+
+```bash
+sudo add-apt-repository ppa:mayeut-github/python-resolute
+```
+```bash
+sudo apt update
+```
+```bash
+sudo apt install python3.9
+```
+```bash
+sudo apt install python3.9-venv
+```
+```bash
+python3.9 --version
+```
   
-Cоздать и активировать виртуальное окружение:
+### Cоздать и активировать виртуальное окружение:
 
 * Если у вас Linux/macOS
   
 ```bash
-python3 -m venv venv
+python3.9 -m venv venv
 ```
 ```bash
 source venv/bin/activate
@@ -48,6 +73,10 @@ python -m pip install --upgrade pip
 
 ```bash
 pip install -r backend/requirements.txt
+```
+
+```bash
+pip list
 ```
 
 ### Автор проекта
